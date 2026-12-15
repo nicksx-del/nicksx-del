@@ -1,115 +1,77 @@
-<p align="center">
-  <a href="https://github.com/nicksx-del">
-    <img src="./assets/nicksps2.png" alt="nicksx-del GitHub profile banner" />
-  </a>
-</p>
+<!-- Conceito: menu do Memory Card do PS2. Cada projeto é um "save". -->
 
-<p align="center">
-  <strong>PRESS START TO ENTER MY GITHUB PROFILE</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./assets/playstation.gif" alt="PlayStation animation" width="320" />
-</p>
+<img src="https://github.com/nicksx-del/nicksx-del/raw/main/assets/nicksps2.png" width="100%" alt="nicksx-del" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STYLE-PS2%20MOOD-0b0f16?style=for-the-badge&labelColor=111827" alt="PS2 mood badge" />
-  <img src="https://img.shields.io/badge/FOCUS-INTERFACES%20%2B%20MOTION-0b0f16?style=for-the-badge&labelColor=111827" alt="Focus badge" />
-  <img src="https://img.shields.io/badge/LOCATION-BRAZIL-0b0f16?style=for-the-badge&labelColor=111827" alt="Brazil badge" />
-</p>
+### Nicolas Silveira · Front-end & Interfaces
 
-<table width="100%">
-  <tr>
-    <td width="36%" valign="top">
-      <p align="center">
-        <img src="https://github.com/nicksx-del.png?size=240" width="180" alt="nicksx-del avatar" />
-      </p>
-      <h3 align="center">Nicolas Silveira</h3>
-      <p align="center"><strong>@nicksx-del</strong></p>
-      <p align="center" id="contact">
-        <a href="https://github.com/nicksx-del">
-          <img src="https://img.shields.io/badge/GITHUB-10151f?style=flat-square&labelColor=0b0f16&color=1f2937&logo=github&logoColor=ffffff" alt="GitHub" />
-        </a>
-        <a href="https://www.linkedin.com/in/nicolas-silveira-69ba42397/">
-          <img src="https://img.shields.io/badge/LINKEDIN-10151f?style=flat-square&labelColor=0b0f16&color=1f2937&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-        </a>
-        <a href="mailto:nicolas9silveira@gmail.com">
-          <img src="https://img.shields.io/badge/EMAIL-10151f?style=flat-square&labelColor=0b0f16&color=1f2937&logo=gmail&logoColor=EA4335" alt="Email" />
-        </a>
-      </p>
-    </td>
-    <td width="64%" valign="top">
-      <p align="center">
-        <strong>ABOUT</strong>
-      </p>
-      <p align="center">
-        My GitHub is my calling card: identity-driven projects, clean interfaces, and a PS2-inspired atmosphere.
-      </p>
-      <p align="center">
-        <strong>MENU</strong>
-      </p>
-      <p align="center">
-        <a href="#stack">
-          <img src="https://img.shields.io/badge/STACK-10151f?style=flat-square&labelColor=0b0f16&color=1f2937&logoColor=8be9fd" alt="Stack" />
-        </a>
-        <a href="#projects">
-          <img src="https://img.shields.io/badge/PROJECTS-10151f?style=flat-square&labelColor=0b0f16&color=1f2937&logoColor=8be9fd" alt="Projects" />
-        </a>
-        <a href="#now">
-          <img src="https://img.shields.io/badge/NOW-10151f?style=flat-square&labelColor=0b0f16&color=1f2937&logoColor=8be9fd" alt="Now" />
-        </a>
-        <a href="#contact">
-          <img src="https://img.shields.io/badge/CONTACT-10151f?style=flat-square&labelColor=0b0f16&color=1f2937&logoColor=8be9fd" alt="Contact" />
-        </a>
-      </p>
-      <p align="center">
-        <strong>STACK</strong>
-      </p>
-      <p align="center" id="stack">
-        <img src="https://skillicons.dev/icons?i=react,typescript,javascript,html,css,flutter,androidstudio,figma,git,github" alt="stack" />
-      </p>
-    </td>
-  </tr>
+Construo interfaces com identidade própria: movimento, atmosfera e hierarquia clara.<br/>
+Hoje focado em **React**, **React Native** e **Three.js**. Minas Gerais, Brasil.
+
+<a href="mailto:nicolas9silveira@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+</div>
+
+---
+
+```
+MEMORY CARD (PS2) / SLOT 1 ─────────────────────── 3 SAVES ENCONTRADOS
+```
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**▸ AURORA**<br/>
+<sub>BANCO DIGITAL · REACT</sub>
+
+Banco digital fictício com fluxo completo de conta, extrato e cartões. Front-end meu, back-end em dupla.
+
+[`ABRIR SAVE →`](https://github.com/nicksx-del/REPO-AURORA)
+
+</td>
+<td width="33%" valign="top">
+
+**▸ VINIL**<br/>
+<sub>PLAYER · SPOTIFY / YOUTUBE</sub>
+
+Cole o link de uma música: o disco gira com a capa e toca. Interface 100% sobre movimento.
+
+[`ABRIR SAVE →`](https://github.com/nicksx-del/REPO-VINIL)
+
+</td>
+<td width="33%" valign="top">
+
+**▸ FITTO**<br/>
+<sub>CONSULTORIA FITNESS · APP</sub>
+
+App de consultoria com acompanhamento de treinos e alunos.
+
+[`ABRIR SAVE →`](https://github.com/nicksx-del/App-Consultoria)
+
+</td>
+</tr>
 </table>
 
-<table width="100%">
-  <tr>
-    <td width="46%" valign="top" align="center">
-      <p align="center" id="projects">
-        <strong>TOP PROJECT</strong>
-      </p>
-      <a href="https://github.com/nicksx-del/App-Consultoria">
-        <img src="./assets/consultoriaps2.png" alt="Consultoria Fitto project card" width="280" />
-      </a>
-      <p align="center">
-        <strong>Consultoria Fitto</strong>
-      </p>
-      <p align="center">
-        A PS2-inspired interface focused on visual identity and strong first-impression impact.
-      </p>
-    </td>
-    <td width="54%" valign="top">
-      <p align="center" id="now">
-        <strong>NOW PLAYING</strong>
-      </p>
-      <ul>
-        <li>Building interfaces with a strong visual personality.</li>
-        <li>Refining motion, composition, and content hierarchy.</li>
-        <li>Turning ideas into experiences that feel like real products.</li>
-      </ul>
-      <p align="center">
-        <strong>WHAT I LIKE TO BUILD</strong>
-      </p>
-      <ul>
-        <li>Landing pages with strong identity</li>
-        <li>Mobile apps with clean, fast flows</li>
-        <li>Consistent design systems</li>
-        <li>Experiences with atmosphere, glow, and contrast</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+---
 
-<p align="center">
-  CLEAN LINKS, QUICK ACCESS, SAME PS2 MOOD.
-</p>
+<div align="center">
+
+**SISTEMA**
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,threejs,html,css,figma,git&theme=dark" />
+
+</div>
+
+```
+STATUS ATUAL
+> estudando ........ Sistemas de Informação (2027)
+> construindo ...... Aurora v2
+> aprendendo ....... Three.js / animação de interface
+```
+
+<div align="center">
+<sub>PRESS ◯ TO RETURN</sub>
+</div>
